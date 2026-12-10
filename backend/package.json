@@ -7,6 +7,17 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js"
   },
+  "keywords": [
+    "offline-first",
+    "sync-queue",
+    "idempotency",
+    "nodejs",
+    "express",
+    "sequelize",
+    "mysql"
+  ],
+  "author": "Chevy Tafsir Alamsyach (PoietesDev)",
+  "license": "MIT",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
