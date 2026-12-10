@@ -19,5 +19,5 @@ Pada aplikasi operasional (seperti kasir multi-terminal atau pencatatan transaks
 ## Menjalankan Proyek Secara Lokal
 1. Clone repositori ini:
    ```bash
-   git clone <url-repo-kamu>
+   git clone PoietesDev/offline-first-sync-queue
    cd offline-first-sync-queue
