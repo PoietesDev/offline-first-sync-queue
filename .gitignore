@@ -1,0 +1,15 @@
+# 1. Buat .gitignore di root proyek agar node_modules dan .env aman tidak ikut ter-push
+@"
+node_modules/
+.env
+backend/.env
+frontend/.env
+dist/
+*.log
+.DS_Store
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+# 2. Tambahkan file, commit pertama, dan push ke GitHub
+git add .
+git commit -m "chore: setup initial project structure and backend models"
+git push -u origin main
